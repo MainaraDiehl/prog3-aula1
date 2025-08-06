@@ -32,6 +32,7 @@ tem_mestrado = False
 esta_apto = experiencia >= 5 or tem_mestrado == True
 print(esta_apto)
 
+dia = 6
 if esta_apto:
     print('Enviar E-mail')
 else:
